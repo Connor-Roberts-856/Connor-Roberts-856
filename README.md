@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hey all, I'm Connor-Roberts-856
 
-<!--
-**Connor-Roberts-856/Connor-Roberts-856** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Talk is cheap, show me the code. Build engineer.
 
-Here are some ideas to get you started:
+Programmer by day, tinkerer by night. | Security engineer | learning Dutch & Catalan | tennis
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Things I build with:** `PHP` · `Go & Docker` · `SQL & PostgreSQL` · `C++` · `JavaScript & React` · `Zig` · `Python & SQL`
+
+**Currently:** Building a data pipeline; Exploring CSS.
+
+**Spoken languages:** Speaks Czech
+
+**Beyond code:** Loves hiking. Will happily debate editor themes.
+
+**Things I'm into:** open source and databases
+
+Cheers!
